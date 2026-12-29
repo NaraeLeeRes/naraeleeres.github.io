@@ -5,8 +5,8 @@
 # prevent it from being included in the site.
 
 main:
-#  - title: "CV"
-#    url: /cv/
+  - title: "CV"
+    url: /cv/
 
   - title: "Research"
     url: /publications/
@@ -14,7 +14,7 @@ main:
   - title: "Policy"
     url: /portfolio/    
 
-  - title: "Partnership"
+  - title: "Grant & Partnership"
     url: /partnership/    
     
   - title: "Teaching & Training"
